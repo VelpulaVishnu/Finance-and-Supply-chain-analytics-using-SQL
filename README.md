@@ -1,0 +1,2 @@
+# Finance and Supply chain analytics using SQL
+This project shows how SQL can be used to study and improve Supply Chain and Financial performance. It helps analyze sales trends, forecast accuracy, profit margins, and customer performance. By combining actual sales, forecast, and cost data, businesses can track important metrics, make more accurate predictions, and increase profits through better decisions.
